@@ -24,8 +24,11 @@ public class Order {
     private String userEmail;
 
     private BigDecimal totalAmount = BigDecimal.ZERO;
-@Enumerated
-    private OrderStatus status =  OrderStatus.PENDING;
+    @Enumerated
+    private OrderStatus status = OrderStatus.PENDING;
+
+    @Column(name = "table_session_id")
+    private Long tableSessionId;
 
     private LocalDateTime orderDate;
 
@@ -40,14 +43,13 @@ public class Order {
     private LocalDateTime completedAt;
 
     @OneToMany(mappedBy = "order",
-    cascade = CascadeType.ALL,
-    orphanRemoval = true)
+            cascade = CascadeType.ALL,
+            orphanRemoval = true)
     private List<OrderItem> items = new ArrayList<>();
 
-    public void onCreate(){
+    public void onCreate() {
         orderDate = LocalDateTime.now();
     }
-
 
 
 }

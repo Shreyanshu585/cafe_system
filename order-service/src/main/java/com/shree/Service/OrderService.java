@@ -7,7 +7,7 @@ import com.shree.Model.OrderStatus;
 import java.util.List;
 
 public interface OrderService {
-    OrderDTO placeOder(String userEmail,String token);
+    OrderDTO placeOder(String userEmail, String token, Long tableId);
     List<OrderDTO> getMyOrder(String userEmail);
     OrderDTO getOrderById(Long orderId , String userEmail);
     OrderDTO cancelOrder(Long orderId , String userEmail);

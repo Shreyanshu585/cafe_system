@@ -18,14 +18,21 @@ public class OrderController {
     private final OrderService orderService;
 
 
+
     @PostMapping("/place")
-    public ResponseEntity<OrderDTO> placeOrder(Authentication authentication,
-                                               @RequestHeader("Authorization") String authorizationHeader) {
+    public ResponseEntity<OrderDTO> placeOrder(
+            Authentication authentication,
+            @RequestHeader("Authorization") String authorizationHeader,
+            @RequestParam Long tableId) {
+
         String userEmail = authentication.getName();
         String token = authorizationHeader.substring(7);
 
-        return ResponseEntity.ok(orderService.placeOder(userEmail, token));
+        return ResponseEntity.ok(
+                orderService.placeOder(userEmail, token, tableId)
+        );
     }
+
 
 
     @GetMapping("/my-orders")

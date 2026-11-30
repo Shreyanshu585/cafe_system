@@ -50,6 +50,22 @@ spring:
               predicates:
                 - Path=/api/payments/**
 
+            - id: table-service
+              uri: lb://TABLE-SERVICE
+              predicates:
+                - Path=/api/tables/**,/api/table-sessions/**
+
+
+            - id: notification-service
+              uri: lb://NOTIFICATION-SERVICE
+              predicates:
+                - Path=/api/notifications/**
+
+            - id: review-service
+              uri: lb://REVIEW-SERVICE
+              predicates:
+                - Path=/api/reviews/**
+
 eureka:
   instance:
     prefer-ip-address: true

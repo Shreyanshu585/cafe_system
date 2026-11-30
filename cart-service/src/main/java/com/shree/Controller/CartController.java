@@ -43,7 +43,7 @@ public class CartController {
 
 
     @PutMapping("/update/{productId}")
-    private ResponseEntity<CartDTO> updateQuantity(Authentication authentication,
+    public ResponseEntity<CartDTO> updateQuantity(Authentication authentication,
                                                    @PathVariable Long productId,
     @RequestParam Integer quantity)
     { String userEmail = authentication.getName();
