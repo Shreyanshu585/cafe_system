@@ -6,16 +6,6 @@
       <list>
         <option value="$PROJECT_DIR$/auth-service/pom.xml" />
         <option value="$PROJECT_DIR$/cart-service/pom.xml" />
-        <option value="$PROJECT_DIR$/eureka-server/pom.xml" />
-        <option value="$PROJECT_DIR$/order-service/pom.xml" />
-        <option value="$PROJECT_DIR$/gateway-service/pom.xml" />
-        <option value="$PROJECT_DIR$/product-service/pom.xml" />
-        <option value="$PROJECT_DIR$/category-service/pom.xml" />
-        <option value="$PROJECT_DIR$/payment-service/pom.xml" />
-        <option value="$PROJECT_DIR$/menu-service/pom.xml" />
-        <option value="$USER_HOME$/Downloads/cafe_zips/table-service/table-service/pom.xml" />
-        <option value="$USER_HOME$/Downloads/cafe_zips/notification-service/notification-service/pom.xml" />
-        <option value="$USER_HOME$/Downloads/cafe_zips/review-service/review-service/pom.xml" />
       </list>
     </option>
   </component>

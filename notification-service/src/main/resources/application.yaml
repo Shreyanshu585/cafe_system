@@ -1,0 +1,40 @@
+server:
+  port: 8039
+
+spring:
+  application:
+    name: notification-service
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/cafe_notificationdb
+    username: root
+    password: Shree1@
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+
+jwt:
+  secret: ${JWT_SECRET}
+
+
+
+eureka:
+  instance:
+    prefer-ip-address : true
+
+  client:
+    fetch-registry: true
+    register-with-eureka: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
