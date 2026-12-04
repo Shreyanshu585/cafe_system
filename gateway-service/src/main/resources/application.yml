@@ -66,6 +66,11 @@ spring:
               predicates:
                 - Path=/api/reviews/**
 
+            - id: analytic-service
+              uri: lb://ANALYTICS-SERVICE
+              predicates:
+                - Path=/api/analytics/**
+
 eureka:
   instance:
     prefer-ip-address: true
