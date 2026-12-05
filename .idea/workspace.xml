@@ -5,15 +5,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="002a008a-decc-44f4-98e4-7601c35e5079" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/auth-service/src/main/java/com/shree/Config/JwtService.java" beforeDir="false" afterPath="$PROJECT_DIR$/auth-service/src/main/java/com/shree/Config/JwtService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/auth-service/src/main/java/com/shree/Model/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/auth-service/src/main/java/com/shree/Model/User.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/gateway-service/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/gateway-service/src/main/resources/application.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/review-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/review-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Client/TableClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Client/TableClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Controller/OrderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Controller/OrderController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/DTO/OrderDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/DTO/OrderDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/DTO/OrderMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Model/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Model/Order.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Service/Impl/OderServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Service/Impl/OderServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Controller/ReviewController.java" beforeDir="false" afterPath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Controller/ReviewController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Service/Impl/ReviewServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Service/Impl/ReviewServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Service/ReviewService.java" beforeDir="false" afterPath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Service/ReviewService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Controller/TableSessionController.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Controller/TableSessionController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Repository/TableSessionRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Repository/TableSessionRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Service/Impl/TableSessionServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Service/Impl/TableSessionServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Service/TableSessionService.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Service/TableSessionService.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,28 +58,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AnalyticsServiceApplication.executor": "Run",
-    "Application.AuthServiceApplication.executor": "Run",
-    "Application.CartServiceApplication.executor": "Run",
-    "Application.CategoryServiceApplication.executor": "Run",
-    "Application.EurekaServerApplication.executor": "Run",
-    "Application.GatewayServiceApplication.executor": "Run",
-    "Application.MenuServiceApplication.executor": "Run",
-    "Application.NotificationServiceApplication.executor": "Run",
-    "Application.OrderServiceApplication.executor": "Run",
-    "Application.PaymentServiceApplication.executor": "Run",
-    "Application.ProductServiceApplication.executor": "Run",
-    "Application.ReviewServiceApplication.executor": "Run",
-    "Application.TableServiceApplication.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AnalyticsServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AuthServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CartServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CategoryServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EurekaServerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GatewayServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MenuServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NotificationServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OrderServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PaymentServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ProductServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReviewServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TableServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="com.shree.DTO" />
@@ -91,16 +99,12 @@
             <map>
               <entry key="AnalyticsServiceApplication" value="STOPPED" />
               <entry key="AuthServiceApplication" value="STOPPED" />
-              <entry key="CartServiceApplication" value="STOPPED" />
+              <entry key="CartServiceApplication" value="FAILED" />
               <entry key="CategoryServiceApplication" value="STOPPED" />
-              <entry key="EurekaServerApplication" value="STOPPED" />
-              <entry key="GatewayServiceApplication" value="STOPPED" />
               <entry key="MenuServiceApplication" value="STOPPED" />
-              <entry key="NotificationServiceApplication" value="STOPPED" />
-              <entry key="OrderServiceApplication" value="STOPPED" />
-              <entry key="PaymentServiceApplication" value="STOPPED" />
-              <entry key="ProductServiceApplication" value="STOPPED" />
-              <entry key="ReviewServiceApplication" value="STOPPED" />
+              <entry key="NotificationServiceApplication" value="FAILED" />
+              <entry key="OrderServiceApplication" value="FAILED" />
+              <entry key="PaymentServiceApplication" value="FAILED" />
               <entry key="TableServiceApplication" value="STOPPED" />
             </map>
           </value>
@@ -108,7 +112,7 @@
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Application.CategoryServiceApplication">
+  <component name="RunManager" selected="Application.NotificationServiceApplication">
     <configuration name="AnalyticsServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <envs>
         <env name="JWT_SECRET" value="cafeingega5tbh6r4cgmk8tdgvhyuf5dvgfyddr3wsymjkolhcxzyjjmpojddsgtgngjgdcjkhdshtygdniuytrews" />
@@ -141,12 +145,54 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="CartServiceApplication" type="Application" factoryName="Application" nameIsGenerated="true">
+      <envs>
+        <env name="JWT_SECRET" value="cafeingega5tbh6r4cgmk8tdgvhyuf5dvgfyddr3wsymjkolhcxzyjjmpojddsgtgngjgdcjkhdshtygdniuytrews" />
+      </envs>
+      <option name="MAIN_CLASS_NAME" value="com.shree.CartServiceApplication" />
+      <module name="cart-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.shree.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="CategoryServiceApplication" type="Application" factoryName="Application" nameIsGenerated="true">
       <envs>
         <env name="JWT_SECRET" value="cafeingega5tbh6r4cgmk8tdgvhyuf5dvgfyddr3wsymjkolhcxzyjjmpojddsgtgngjgdcjkhdshtygdniuytrews" />
       </envs>
       <option name="MAIN_CLASS_NAME" value="com.shree.CategoryServiceApplication" />
       <module name="category-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.shree.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EurekaServerApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.shree.EurekaServerApplication" />
+      <module name="eureka-server" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.shree.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GatewayServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.shree.GatewayServiceApplication" />
+      <module name="gateway-service" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="com.shree.*" />
@@ -173,12 +219,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ProductServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="NotificationServiceApplication" type="Application" factoryName="Application" nameIsGenerated="true">
       <envs>
         <env name="JWT_SECRET" value="cafeingega5tbh6r4cgmk8tdgvhyuf5dvgfyddr3wsymjkolhcxzyjjmpojddsgtgngjgdcjkhdshtygdniuytrews" />
       </envs>
-      <option name="MAIN_CLASS_NAME" value="com.shree.ProductServiceApplication" />
-      <module name="product-service" />
+      <option name="MAIN_CLASS_NAME" value="com.shree.NotificationServiceApplication" />
+      <module name="notification-service" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="com.shree.*" />
@@ -189,12 +235,28 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ReviewServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="OrderServiceApplication" type="Application" factoryName="Application" nameIsGenerated="true">
       <envs>
         <env name="JWT_SECRET" value="cafeingega5tbh6r4cgmk8tdgvhyuf5dvgfyddr3wsymjkolhcxzyjjmpojddsgtgngjgdcjkhdshtygdniuytrews" />
       </envs>
-      <option name="MAIN_CLASS_NAME" value="com.shree.ReviewServiceApplication" />
-      <module name="review-service" />
+      <option name="MAIN_CLASS_NAME" value="com.shree.OrderServiceApplication" />
+      <module name="order-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.shree.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PaymentServiceApplication" type="Application" factoryName="Application" nameIsGenerated="true">
+      <envs>
+        <env name="JWT_SECRET" value="cafeingega5tbh6r4cgmk8tdgvhyuf5dvgfyddr3wsymjkolhcxzyjjmpojddsgtgngjgdcjkhdshtygdniuytrews" />
+      </envs>
+      <option name="MAIN_CLASS_NAME" value="com.shree.PaymentServiceApplication" />
+      <module name="payment-service" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="com.shree.*" />
@@ -225,17 +287,21 @@
       <item itemvalue="Application.CategoryServiceApplication" />
       <item itemvalue="Application.MenuServiceApplication" />
       <item itemvalue="Application.TableServiceApplication" />
+      <item itemvalue="Application.CartServiceApplication" />
+      <item itemvalue="Application.OrderServiceApplication" />
+      <item itemvalue="Application.PaymentServiceApplication" />
+      <item itemvalue="Application.NotificationServiceApplication" />
+      <item itemvalue="Application.GatewayServiceApplication" />
+      <item itemvalue="Application.EurekaServerApplication" />
       <item itemvalue="Application.AnalyticsServiceApplication" />
       <item itemvalue="Application.AuthServiceApplication" />
-      <item itemvalue="Application.ReviewServiceApplication" />
-      <item itemvalue="Application.ProductServiceApplication" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.ProductServiceApplication" />
-        <item itemvalue="Application.AuthServiceApplication" />
-        <item itemvalue="Application.ReviewServiceApplication" />
+        <item itemvalue="Application.GatewayServiceApplication" />
         <item itemvalue="Application.AnalyticsServiceApplication" />
+        <item itemvalue="Application.EurekaServerApplication" />
+        <item itemvalue="Application.AuthServiceApplication" />
       </list>
     </recent_temporary>
   </component>

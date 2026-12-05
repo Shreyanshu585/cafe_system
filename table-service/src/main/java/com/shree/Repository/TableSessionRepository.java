@@ -5,6 +5,7 @@ import com.shree.Model.TableSession;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
+import java.util.List;
 import java.util.Optional;
 @Repository
 public interface TableSessionRepository extends JpaRepository<TableSession,Long> {
@@ -29,4 +30,6 @@ public interface TableSessionRepository extends JpaRepository<TableSession,Long>
             String customerEmail,
             SessionStatus status
     );
+    List<TableSession> findAllByStatus(SessionStatus status);
+
 }

@@ -1,6 +1,6 @@
 package com.shree.Model;
 
-import com.shree.DTO.OrderItemDTO;
+
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -29,7 +29,8 @@ public class Order {
 
     @Column(name = "table_session_id")
     private Long tableSessionId;
-
+    @Column(name = "table_number")
+    private Integer tableNumber;
     private LocalDateTime orderDate;
 
     private LocalDateTime acceptedAt;
@@ -42,14 +43,16 @@ public class Order {
 
     private LocalDateTime completedAt;
 
+
     @OneToMany(mappedBy = "order",
             cascade = CascadeType.ALL,
             orphanRemoval = true)
     private List<OrderItem> items = new ArrayList<>();
 
-    public void onCreate() {
-        orderDate = LocalDateTime.now();
+    @PrePersist
+    protected void onCreate() {
+        if (orderDate == null) {
+            orderDate = LocalDateTime.now();
+        }
     }
-
-
 }

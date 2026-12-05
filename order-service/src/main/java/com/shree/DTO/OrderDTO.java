@@ -33,6 +33,8 @@ public class OrderDTO {
     private LocalDateTime estimatedReadyAt;
 
     private LocalDateTime readyAt;
+    private Long tableSessionId;
+    private Integer tableNumber;
 
     private LocalDateTime completedAt;
     private List<OrderItemDTO> items;

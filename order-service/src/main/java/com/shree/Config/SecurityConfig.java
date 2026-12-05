@@ -37,7 +37,10 @@ public class SecurityConfig {
                                 "/api/orders/*/start-preparing",
                                 "/api/orders/*/reject"
                         ).hasRole("ADMIN")
-
+                        .requestMatchers(
+                                HttpMethod.GET,
+                                "/api/orders/admin/all-with-payments"
+                        ).hasRole("ADMIN")
                         .requestMatchers(
                                 HttpMethod.GET,
                                 "/api/orders/admin/all"

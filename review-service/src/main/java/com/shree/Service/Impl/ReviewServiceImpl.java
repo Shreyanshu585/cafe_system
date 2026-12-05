@@ -1,5 +1,9 @@
 package com.shree.Service.Impl;
 
+import com.shree.Client.OrderClient;
+import com.shree.Client.OrderVerificationResponse;
+import com.shree.Client.PaymentClient;
+import com.shree.Client.PaymentVerificationResponse;
 import com.shree.DTO.ReviewDTO;
 import com.shree.Model.Review;
 import com.shree.Repository.ReviewRepository;
@@ -13,37 +17,80 @@ import java.util.List;
 public class ReviewServiceImpl implements ReviewService {
 
     private final ReviewRepository reviewRepository;
-
+    private final OrderClient orderClient;
+    private final PaymentClient paymentClient;
     @Override
-    public ReviewDTO createReview(ReviewDTO reviewDTO, String customerEmail) {
-        if (reviewDTO.getRating() == null ||
-                reviewDTO.getRating() < 1 ||
-                reviewDTO.getRating() > 5) {
+    public ReviewDTO createReview(
+            ReviewDTO reviewDTO,
+            String customerEmail,
+            String token) {
+
+        // 1. Validate rating
+        if (reviewDTO.getRating() == null
+                || reviewDTO.getRating() < 1
+                || reviewDTO.getRating() > 5) {
             throw new RuntimeException("Rating must be between 1 and 5");
         }
 
+        // 2. Validate order ID
         if (reviewDTO.getOrderId() == null) {
             throw new RuntimeException("Order ID is required");
         }
 
-        boolean alreadyReviewed =
-                reviewRepository.existsByOrderIdAndCustomerEmail(
-                        reviewDTO.getOrderId(), customerEmail);
+        Long orderId = reviewDTO.getOrderId();
 
-        if (alreadyReviewed) {
+        // 3. Verify order through Order Service
+        OrderVerificationResponse order =
+                orderClient.getOrder(orderId, token);
+
+        if (order == null) {
+            throw new RuntimeException("Order not found");
+        }
+
+        // 4. Verify order ownership
+        if (!customerEmail.equalsIgnoreCase(order.getUserEmail())) {
+            throw new RuntimeException("You cannot review another customer's order");
+        }
+
+        // 5. Verify order is completed
+        if (!"COMPLETED".equalsIgnoreCase(order.getStatus())) {
+            throw new RuntimeException("You can review only completed orders");
+        }
+
+        // 6. Verify successful payment
+        List<PaymentVerificationResponse> payments =
+                paymentClient.getMyPayments(token);
+
+        boolean paymentSuccessful = payments != null && payments.stream()
+                .anyMatch(payment ->
+                        orderId.equals(payment.getOrderId())
+                                && customerEmail.equalsIgnoreCase(payment.getUserEmail())
+                                && "SUCCESS".equalsIgnoreCase(payment.getPaymentStatus())
+                );
+
+        if (!paymentSuccessful) {
+            throw new RuntimeException(
+                    "A successful payment is required before reviewing this order");
+        }
+
+        // 7. Prevent duplicate reviews
+        if (reviewRepository.existsByOrderIdAndCustomerEmail(
+                orderId, customerEmail)) {
             throw new RuntimeException("You have already reviewed this order");
         }
 
+        // 8. Create and save review
         Review review = Review.builder()
-                .orderId(reviewDTO.getOrderId())
+                .orderId(orderId)
                 .customerEmail(customerEmail)
                 .rating(reviewDTO.getRating())
                 .comment(reviewDTO.getComment())
                 .build();
-        Review savedReview = reviewRepository.save(review);
-        return toDto(review);
-    }
 
+        Review savedReview = reviewRepository.save(review);
+
+        return toDto(savedReview);
+    }
     @Override
     public List<ReviewDTO> getAllReviews() {
         return reviewRepository.findAllByOrderByCreatedAtDesc()

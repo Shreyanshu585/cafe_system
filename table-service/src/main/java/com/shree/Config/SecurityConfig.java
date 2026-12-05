@@ -43,6 +43,11 @@ public class SecurityConfig {
                         // Retrieve active session
                         .requestMatchers(
                                 HttpMethod.GET,
+                                "/api/table-sessions/active"
+                        ).hasRole("ADMIN")
+
+                        .requestMatchers(
+                                HttpMethod.GET,
                                 "/api/table-sessions/active/**")
                         .hasAnyRole("ADMIN", "CUSTOMER")
 

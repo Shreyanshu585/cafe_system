@@ -19,17 +19,20 @@ public class ReviewController {
 
 
     @PostMapping
-    public ResponseEntity<ReviewDTO> createReview(@RequestBody ReviewDTO reviewDTO,
-                                                  Authentication authentication){
+    public ResponseEntity<ReviewDTO> createReview(
+            @RequestBody ReviewDTO reviewDTO,
+            Authentication authentication,
+            @RequestHeader("Authorization") String authorizationHeader) {
 
         String customerEmail = authentication.getName();
+        String token = authorizationHeader.substring(7);
 
         return new ResponseEntity<>(
-                reviewService.createReview(reviewDTO, customerEmail),
+                reviewService.createReview(reviewDTO, customerEmail, token),
                 HttpStatus.CREATED
         );
-
     }
+
 
     @GetMapping
     public ResponseEntity<List<ReviewDTO>> getAllReviews() {

@@ -1,5 +1,6 @@
 package com.shree.Service.Impl;
 
+import com.shree.DTO.ActiveSessionResponse;
 import com.shree.DTO.SessionResponse;
 import com.shree.Model.CafeTable;
 import com.shree.Model.SessionStatus;
@@ -12,6 +13,7 @@ import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
 
 
 @Service
@@ -104,6 +106,25 @@ public class TableSessionServiceImpl implements TableSessionService {
         tableRepository.save(cafeTable);
         return toDto(session);
     }
+
+
+    @Override
+    public List<ActiveSessionResponse> getAllActiveSessions() {
+
+        return tableSessionRepository
+                .findAllByStatus(SessionStatus.ACTIVE)
+                .stream()
+                .map(session -> ActiveSessionResponse.builder()
+                        .sessionId(session.getId())
+                        .tableId(session.getCafeTable().getId())
+                        .tableNumber(session.getCafeTable().getTableNumber())
+                        .customerEmail(session.getCustomerEmail())
+                        .status(session.getStatus())
+                        .createdAt(session.getCreatedAt())
+                        .build())
+                .toList();
+    }
+
 
     private SessionResponse toDto(TableSession session) {
 

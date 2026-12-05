@@ -1,11 +1,14 @@
 package com.shree.Controller;
 
+import com.shree.DTO.ActiveSessionResponse;
 import com.shree.DTO.SessionResponse;
 import com.shree.Service.TableSessionService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.Authentication;
 import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
 
 @RestController
 @RequiredArgsConstructor
@@ -24,17 +27,15 @@ public class TableSessionController {
                         tableId, customerEmail));
     }
 
-    @GetMapping("/active/{tableId}")
-    public ResponseEntity<SessionResponse> getActiveSession(
-            @PathVariable Long tableId,
-            Authentication authentication) {
 
-        String customerEmail = authentication.getName();
+    @GetMapping("/active")
+    public ResponseEntity<List<ActiveSessionResponse>> getAllActiveSessions() {
 
         return ResponseEntity.ok(
-                tableSessionService.getActiveSession(
-                        tableId, customerEmail));
+                tableSessionService.getAllActiveSessions()
+        );
     }
+
 
 //    // Recover session using session token
 //    @GetMapping("/token/{sessionToken}")

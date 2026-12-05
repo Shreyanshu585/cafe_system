@@ -6,7 +6,11 @@ import java.util.List;
 
 public interface ReviewService {
 
-    ReviewDTO createReview(ReviewDTO reviewDTO, String customerEmail);
+    ReviewDTO createReview(
+            ReviewDTO reviewDTO,
+            String customerEmail,
+            String token
+    );
 
 
     List<ReviewDTO> getAllReviews();

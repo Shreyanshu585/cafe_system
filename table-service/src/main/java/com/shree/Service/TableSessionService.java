@@ -1,6 +1,9 @@
 package com.shree.Service;
 
+import com.shree.DTO.ActiveSessionResponse;
 import com.shree.DTO.SessionResponse;
+
+import java.util.List;
 
 public interface TableSessionService {
     SessionResponse startSession(Long tableId , String customerEmail);
@@ -10,5 +13,5 @@ public interface TableSessionService {
 //    SessionResponse getSessionByToken(String sessionToken);
 
     SessionResponse closeSession(Long sessionId);
-
+    List<ActiveSessionResponse> getAllActiveSessions();
 }

@@ -38,6 +38,8 @@ public class OrderMapper {
                 .estimatedReadyAt(order.getEstimatedReadyAt())
                 .readyAt(order.getReadyAt())
                 .completedAt(order.getCompletedAt())
+                .tableSessionId(order.getTableSessionId())
+                .tableNumber(order.getTableNumber())
                 .items(itemDTOs)
                 .build();
     }

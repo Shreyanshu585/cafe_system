@@ -1,5 +1,6 @@
 package com.shree.Service.Impl;
 
+import com.shree.Client.ActiveTableSessionResponse;
 import com.shree.Client.CartClient;
 import com.shree.Client.PaymentClient;
 import com.shree.Client.TableClient;
@@ -35,9 +36,12 @@ public class OderServiceImpl implements OrderService {
     @Override
     @Transactional
     public OrderDTO placeOder(String userEmail, String token, Long tableId) {
-        // 1. Get active table session ID
-        Long sessionId = tableClient.getActiveSessionId(tableId, token);
+        // 1. Get active table session details
+        ActiveTableSessionResponse session =
+                tableClient.getActiveSession(tableId, token);
 
+        Long sessionId = session.getSessionId();
+        Integer tableNumber = session.getTableNumber();
         // 2. Get customer cart
         JsonNode cart = cartClient.getCart(token);
 
@@ -47,6 +51,7 @@ public class OderServiceImpl implements OrderService {
         order.setUserEmail(userEmail);
         order.setStatus(OrderStatus.PENDING);
         order.setTableSessionId(sessionId);
+        order.setTableNumber(tableNumber);
 
         BigDecimal totalAmount = BigDecimal.ZERO;
 
