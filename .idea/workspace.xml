@@ -5,12 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="002a008a-decc-44f4-98e4-7601c35e5079" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/Exception/BadRequestException.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Exception/BadRequestException.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/Exception/ConflictException.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Exception/ConflictException.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/Exception/DuplicateResourceException.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Exception/DuplicateResourceException.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/Exception/GlobalExceptionHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Exception/GlobalExceptionHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/Exception/ResourceNotFoundException.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Exception/ResourceNotFoundException.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Service/Impl/TableSessionServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Service/Impl/TableSessionServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Exception/GlobalExceptionHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Exception/GlobalExceptionHandler.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
