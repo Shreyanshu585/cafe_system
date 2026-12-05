@@ -30,7 +30,7 @@ public class Order {
     @Column(name = "table_session_id")
     private Long tableSessionId;
     @Column(name = "table_number")
-    private Integer tableNumber;
+    private String tableNumber;
     private LocalDateTime orderDate;
 
     private LocalDateTime acceptedAt;

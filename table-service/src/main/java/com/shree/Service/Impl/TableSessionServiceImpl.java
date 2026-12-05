@@ -1,5 +1,7 @@
 package com.shree.Service.Impl;
 
+import com.shree.Config.Exception.ConflictException;
+import com.shree.Config.Exception.ResourceNotFoundException;
 import com.shree.DTO.ActiveSessionResponse;
 import com.shree.DTO.SessionResponse;
 import com.shree.Model.CafeTable;
@@ -12,6 +14,7 @@ import com.shree.Service.TableSessionService;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
+
 
 import java.util.List;
 
@@ -29,7 +32,7 @@ public class TableSessionServiceImpl implements TableSessionService {
 
         CafeTable cafeTable = tableRepository.findById(tableId)
                 .orElseThrow(() ->
-                        new RuntimeException("Table not found"));
+                        new ResourceNotFoundException("Table not found"));
 
         // Check whether this table already has an active session
         var existingSession = tableSessionRepository
@@ -45,7 +48,7 @@ public class TableSessionServiceImpl implements TableSessionService {
                 return toDto(session);
             }
 
-            throw new RuntimeException(
+            throw new ConflictException(
                     "Table is already occupied by another customer");
         }
 
@@ -76,7 +79,7 @@ public class TableSessionServiceImpl implements TableSessionService {
                         customerEmail,
                         SessionStatus.ACTIVE)
                 .orElseThrow(() ->
-                        new RuntimeException("Your active session was not found"));
+                        new ResourceNotFoundException("Your active session was not found"));
 
         return toDto(session);
     }
@@ -92,11 +95,12 @@ public class TableSessionServiceImpl implements TableSessionService {
 //    }
 
     @Override
+    @Transactional
     public SessionResponse closeSession(Long sessionId) {
         TableSession session = tableSessionRepository
                 .findByIdAndStatus(sessionId, SessionStatus.ACTIVE)
                 .orElseThrow(() ->
-                        new RuntimeException("Active session not found"));
+                        new ResourceNotFoundException("Active session not found"));
 
         session.setStatus(SessionStatus.CLOSED);
         session.setClosedAt(java.time.LocalDateTime.now());

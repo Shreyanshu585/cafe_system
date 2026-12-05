@@ -34,7 +34,7 @@ public class OrderDTO {
 
     private LocalDateTime readyAt;
     private Long tableSessionId;
-    private Integer tableNumber;
+    private String tableNumber;
 
     private LocalDateTime completedAt;
     private List<OrderItemDTO> items;

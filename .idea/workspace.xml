@@ -5,22 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="002a008a-decc-44f4-98e4-7601c35e5079" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/Exception/BadRequestException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/Exception/DuplicateResourceException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/Exception/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/Exception/ResourceNotFoundException.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Client/TableClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Client/TableClient.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Config/SecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Controller/OrderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Controller/OrderController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Client/ActiveTableSessionResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Client/ActiveTableSessionResponse.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/DTO/OrderDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/DTO/OrderDTO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/DTO/OrderMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/DTO/OrderMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/DTO/OrderMapper.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Model/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Model/Order.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Service/Impl/OderServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/java/com/shree/Service/Impl/OderServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Controller/ReviewController.java" beforeDir="false" afterPath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Controller/ReviewController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Exception/GlobalExceptionHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Exception/GlobalExceptionHandler.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Service/Impl/ReviewServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Service/Impl/ReviewServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Service/ReviewService.java" beforeDir="false" afterPath="$PROJECT_DIR$/review-service/src/main/java/com/shree/Service/ReviewService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Config/SecurityConfig.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Controller/TableSessionController.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Controller/TableSessionController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Repository/TableSessionRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Repository/TableSessionRepository.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Service/Impl/TableSessionServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Service/Impl/TableSessionServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Service/TableSessionService.java" beforeDir="false" afterPath="$PROJECT_DIR$/table-service/src/main/java/com/shree/Service/TableSessionService.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -58,30 +56,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.AnalyticsServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AuthServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CartServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CategoryServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EurekaServerApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GatewayServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MenuServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NotificationServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.OrderServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PaymentServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ProductServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ReviewServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TableServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AnalyticsServiceApplication.executor": "Run",
+    "Application.AuthServiceApplication.executor": "Run",
+    "Application.CartServiceApplication.executor": "Run",
+    "Application.CategoryServiceApplication.executor": "Run",
+    "Application.EurekaServerApplication.executor": "Run",
+    "Application.GatewayServiceApplication.executor": "Run",
+    "Application.MenuServiceApplication.executor": "Run",
+    "Application.NotificationServiceApplication.executor": "Run",
+    "Application.OrderServiceApplication.executor": "Run",
+    "Application.PaymentServiceApplication.executor": "Run",
+    "Application.ProductServiceApplication.executor": "Run",
+    "Application.ReviewServiceApplication.executor": "Run",
+    "Application.TableServiceApplication.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/shree/OneDrive/Desktop/cafe_system/Backend/table-service/src/main/java/com/shree/Config"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\shree\OneDrive\Desktop\cafe_system\Backend\table-service\src\main\java\com\shree\Config" />
+    </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="com.shree.DTO" />
     </key>
@@ -99,12 +101,16 @@
             <map>
               <entry key="AnalyticsServiceApplication" value="STOPPED" />
               <entry key="AuthServiceApplication" value="STOPPED" />
-              <entry key="CartServiceApplication" value="FAILED" />
+              <entry key="CartServiceApplication" value="STOPPED" />
               <entry key="CategoryServiceApplication" value="STOPPED" />
+              <entry key="EurekaServerApplication" value="STOPPED" />
+              <entry key="GatewayServiceApplication" value="STOPPED" />
               <entry key="MenuServiceApplication" value="STOPPED" />
-              <entry key="NotificationServiceApplication" value="FAILED" />
-              <entry key="OrderServiceApplication" value="FAILED" />
-              <entry key="PaymentServiceApplication" value="FAILED" />
+              <entry key="NotificationServiceApplication" value="STOPPED" />
+              <entry key="OrderServiceApplication" value="STOPPED" />
+              <entry key="PaymentServiceApplication" value="STOPPED" />
+              <entry key="ProductServiceApplication" value="STOPPED" />
+              <entry key="ReviewServiceApplication" value="STOPPED" />
               <entry key="TableServiceApplication" value="STOPPED" />
             </map>
           </value>
@@ -298,10 +304,10 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.GatewayServiceApplication" />
         <item itemvalue="Application.AnalyticsServiceApplication" />
-        <item itemvalue="Application.EurekaServerApplication" />
         <item itemvalue="Application.AuthServiceApplication" />
+        <item itemvalue="Application.EurekaServerApplication" />
+        <item itemvalue="Application.GatewayServiceApplication" />
       </list>
     </recent_temporary>
   </component>

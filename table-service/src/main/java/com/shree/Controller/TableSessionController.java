@@ -27,7 +27,17 @@ public class TableSessionController {
                         tableId, customerEmail));
     }
 
+    @GetMapping("/active/{tableId}")
+    public ResponseEntity<SessionResponse> getActiveSession(
+            @PathVariable Long tableId,
+            Authentication authentication) {
 
+        String customerEmail = authentication.getName();
+
+        return ResponseEntity.ok(
+                tableSessionService.getActiveSession(
+                        tableId, customerEmail));
+    }
     @GetMapping("/active")
     public ResponseEntity<List<ActiveSessionResponse>> getAllActiveSessions() {
 

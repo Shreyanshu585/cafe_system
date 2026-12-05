@@ -10,6 +10,10 @@ import com.shree.Repository.ReviewRepository;
 import com.shree.Service.ReviewService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
+import com.shree.Exception.BadRequestException;
+import com.shree.Exception.DuplicateResourceException;
+import com.shree.Exception.ResourceNotFoundException;
+import org.springframework.security.access.AccessDeniedException;
 
 import java.util.List;
 @Service
@@ -29,7 +33,7 @@ public class ReviewServiceImpl implements ReviewService {
         if (reviewDTO.getRating() == null
                 || reviewDTO.getRating() < 1
                 || reviewDTO.getRating() > 5) {
-            throw new RuntimeException("Rating must be between 1 and 5");
+            throw new BadRequestException("Rating must be between 1 and 5");
         }
 
         // 2. Validate order ID
@@ -49,7 +53,8 @@ public class ReviewServiceImpl implements ReviewService {
 
         // 4. Verify order ownership
         if (!customerEmail.equalsIgnoreCase(order.getUserEmail())) {
-            throw new RuntimeException("You cannot review another customer's order");
+            throw new AccessDeniedException(
+                    "You cannot review another customer's order");
         }
 
         // 5. Verify order is completed
@@ -76,7 +81,8 @@ public class ReviewServiceImpl implements ReviewService {
         // 7. Prevent duplicate reviews
         if (reviewRepository.existsByOrderIdAndCustomerEmail(
                 orderId, customerEmail)) {
-            throw new RuntimeException("You have already reviewed this order");
+            throw new DuplicateResourceException(
+                    "You have already reviewed this order");
         }
 
         // 8. Create and save review
@@ -111,7 +117,7 @@ public class ReviewServiceImpl implements ReviewService {
     public ReviewDTO getReviewById(Long reviewId) {
         Review review = reviewRepository.findById(reviewId)
                 .orElseThrow(() ->
-                        new RuntimeException("Review not found"));
+                        new ResourceNotFoundException("Review not found"));
         return toDto(review);
     }
 
@@ -119,10 +125,10 @@ public class ReviewServiceImpl implements ReviewService {
     public ReviewDTO updateReview(Long reviewId, ReviewDTO reviewDTO, String customerEmail) {
         Review review = reviewRepository.findById(reviewId)
                 .orElseThrow(() ->
-                        new RuntimeException("Review not found"));
+                        new ResourceNotFoundException("Review not found"));
 
         if (!review.getCustomerEmail().equals(customerEmail)) {
-            throw new RuntimeException(
+            throw new AccessDeniedException(
                     "You are not authorized to update this review");
         }
         if (reviewDTO.getRating() == null ||
@@ -136,22 +142,19 @@ public class ReviewServiceImpl implements ReviewService {
 
         return toDto(reviewRepository.save(review));
     }
-
     @Override
     public void deleteReview(Long reviewId, String customerEmail) {
 
         Review review = reviewRepository.findById(reviewId)
                 .orElseThrow(() ->
-                        new RuntimeException("Review not found"));
+                        new ResourceNotFoundException("Review not found"));
 
-        if (!review.getCustomerEmail().equals(customerEmail)) {
-            throw new RuntimeException(
+        if (!review.getCustomerEmail().equalsIgnoreCase(customerEmail)) {
+            throw new AccessDeniedException(
                     "You are not authorized to delete this review");
         }
 
         reviewRepository.delete(review);
-
-
     }
 
     @Override

@@ -48,7 +48,7 @@ public class SecurityConfig {
 
                         .requestMatchers(
                                 HttpMethod.GET,
-                                "/api/table-sessions/active/**")
+                                "/api/table-sessions/active/*")
                         .hasAnyRole("ADMIN", "CUSTOMER")
 
                         // Close session: OWNER only
