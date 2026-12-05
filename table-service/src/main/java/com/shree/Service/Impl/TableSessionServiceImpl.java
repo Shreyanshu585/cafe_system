@@ -1,7 +1,7 @@
 package com.shree.Service.Impl;
 
-import com.shree.Config.Exception.ConflictException;
-import com.shree.Config.Exception.ResourceNotFoundException;
+import com.shree.Exception.ConflictException;
+import com.shree.Exception.ResourceNotFoundException;
 import com.shree.DTO.ActiveSessionResponse;
 import com.shree.DTO.SessionResponse;
 import com.shree.Model.CafeTable;

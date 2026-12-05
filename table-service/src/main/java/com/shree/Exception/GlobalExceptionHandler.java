@@ -1,8 +1,6 @@
 
-package com.shree.Config.Exception;
+package com.shree.Exception;
 
-import com.shree.Exception.BadRequestException;
-import com.shree.Exception.ResourceNotFoundException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.AccessDeniedException;

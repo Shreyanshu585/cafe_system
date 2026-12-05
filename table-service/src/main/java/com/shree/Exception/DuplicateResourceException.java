@@ -1,4 +1,4 @@
-package com.shree.Config.Exception;
+package com.shree.Exception;
 
 public class DuplicateResourceException extends RuntimeException {
     public DuplicateResourceException(String message) {
